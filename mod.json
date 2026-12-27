@@ -1,13 +1,13 @@
 {
-    "geode": "6.1.0",
+    "geode": "6.2.0",
     "gd": {
         "win": "2.2091"
     },
     "id": "occularpixel.robots_directional_rotation_port",
-    "name": "Robots Directional Rotation Port",
-    "version": "v1.0.0",
+    "name": "RDR Port",
+    "version": "v1.0.1",
     "developer": "OccularPixel",
-    "description": "Makes robot and spider rotation behave like swing or ship. Port of lil2kki's original mod.",
+    "description": "(reuploaded with updated github) Makes robot and spider rotation behave like swing or ship. Port of lil2kki's original mod.",
     "dependencies": {},
     "settings": {
         "Use bird rotation": {

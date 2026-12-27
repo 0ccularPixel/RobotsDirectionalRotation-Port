@@ -1,14 +1,14 @@
 
 import geodepy
 
-geodepy.name = "Robots Directional Rotation Port"
+geodepy.name = "RDR Port"
 geodepy.id = "occularpixel.robots_directional_rotation_port"
-geodepy.desc = "Makes robot and spider rotation behave like swing or ship. Port of lil2kki's original mod."
-geodepy.version = "v1.0.0"
+geodepy.desc = "(reuploaded with updated github) Makes robot and spider rotation behave like swing or ship. Port of lil2kki's original mod."
+geodepy.version = "v1.0.1"
 geodepy.developer = "OccularPixel"
 geodepy.icon = "resources/logo.png"
 
-geodepy.geode = "6.1.0"
+geodepy.geode = "6.2.0"
 geodepy.gd = {
     "win": "2.2091"
 }
